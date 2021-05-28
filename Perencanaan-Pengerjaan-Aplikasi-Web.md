@@ -9,3 +9,15 @@ Minggu ke-:<br>
 
 SKETSA APLIKASI WEB<br>
 ![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/1.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/2.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/3.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/4.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/5.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/6.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/7.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/8.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/9.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/10.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/11.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/12.jpg)
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/13.jpg)
