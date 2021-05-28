@@ -8,3 +8,4 @@ Minggu ke-:<br>
 6. Mempublikasikan aplikasi web yang telah dibuat.
 
 SKETSA APLIKASI WEB<br>
+![](https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/blob/master/sketsa%20appweb/1.jpg)
