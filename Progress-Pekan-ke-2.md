@@ -1,0 +1,1 @@
+Progress di pekan ini adalah membuat kode program untuk membuat aplikasi web.
