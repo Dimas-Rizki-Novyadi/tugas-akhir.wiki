@@ -5,4 +5,4 @@ GITHUB :<br>
 - <br>
 GITLAB :<br>
 - https://gitlab.com/Dimas_18/tugas-tekweb-lanjut.git --> HTTPS<br>
-- git@gitlab.com:Dimas_18/tugas-tekweb-lanjut.git ------> SSH
+- git@gitlab.com:Dimas_18/tugas-tekweb-lanjut.git -----> SSH
