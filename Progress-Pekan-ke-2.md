@@ -4,7 +4,7 @@ Berikut progress dan hasil pembuatan project aplikasi web Address Book bisa dili
 GITHUB :<br>
 - https://github.com/Dimas-Rizki-Novyadi/tugas-akhir/tree/master/address-book --> Progress Project<br>
 - https://dimas-rizki-novyadi.github.io/tugas-akhir/ -----------------------------------> Deploy Project
-<br>GITLAB :<br>
+GITLAB :<br>
 - https://gitlab.com/Dimas_18/tugas-tekweb-lanjut.git --> HTTPS<br>
 - git@gitlab.com:Dimas_18/tugas-tekweb-lanjut.git -----> SSH<br>
 <br>
